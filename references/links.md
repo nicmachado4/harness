@@ -8,3 +8,4 @@
 - Palm Cove: https://x.com/chetanankola/status/2126621532747354551
 - iOS book series: https://x.com/jordanmorgan10/status/2126368672910332126
 - Mosaic: https://nicmachado4.github.io/mosaic/
+- aiforui.dev emil-design-eng: https://aiforui.dev/skills/emil-design-eng
