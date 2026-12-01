@@ -9,3 +9,4 @@
 - iOS book series: https://x.com/jordanmorgan10/status/2126368672910332126
 - Mosaic: https://nicmachado4.github.io/mosaic/
 - aiforui.dev emil-design-eng: https://aiforui.dev/skills/emil-design-eng
+- App launch legal checklist: https://x.com/suraj_sharma14/status/2127575913587970055
